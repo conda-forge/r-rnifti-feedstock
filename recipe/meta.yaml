@@ -3,7 +3,7 @@
 
 package:
   name: r-rnifti
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: da04f5d8bd9a2146dd84250273da2f2c2204217f5f26c968634ca9c51f2aa7e0
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
